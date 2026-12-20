@@ -2,72 +2,68 @@
 idk learning i guess
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffb3c6,25:ffd6a5,50:caffbf,75:a0c4ff,100:bdb2ff&height=230&section=header&text=yo%2C%20learning%20stuff.&fontSize=46&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=%E2%98%81%EF%B8%8F%20no%20rush%20%C2%B7%20just%20vibes%20%C2%B7%20just%20progress%20%E2%98%81%EF%B8%8F&descAlignY=62&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f14,45:12303a,75:00e5ff,100:e8c872&height=240&section=header&text=RESONANCE%20&fontSize=48&fontColor=e6f7ff&fontAlignY=38&animation=fadeIn&desc=//%20COMMANDER%20FILE%20%E2%80%94%20Basic%20Gat%20//%20STATUS%3A%20TRAINING&descAlignY=60&descSize=15" width="100%"/>
 
-<!-- 🖼️ SLOT 1: MAIN GIF / IMAGE (swap the link, keep the width) -->
-<img
-src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcWNkejg2Ynp6bWNvZDg1ZjZlajZxdGJ5cmp4MzM0aHM5anZyN2Y4MiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/cCoKqGkesK9g3Mbllw/giphy.gif" width="380" alt="main vibe"/>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&pause=1200&color=00E5FF&center=true&vCenter=true&width=560&lines=%3E+initializing+student.exe...;%3E+syncing+frequency+%E3%80%9C%E3%80%9C%E3%80%9C;%3E+mission%3A+build+my+first+game;%3E+all+systems+nominal+%E2%9C%A6" alt="boot text" />
+</a>
 
-<br/>
+<!-- 🖼️ SLOT 1: MAIN ART / GIF (your own screenshot, fan art you made, or any image you have rights to) -->
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcWNkejg2Ynp6bWNvZDg1ZjZlajZxdGJ5cmp4MzM0aHM5anZyN2Y4MiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/cCoKqGkesK9g3Mbllw/giphy.gif" width="420" alt="main visual"/>
 
-☁️ ˚｡⋆ ☁️ ˚｡⋆ ☁️ ˚｡⋆ ☁️
-
-*student · beginner · building things slowly*
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ffb3c6,25:ffd6a5,50:caffbf,75:a0c4ff,100:bdb2ff&height=4&section=header" width="100%"/>
+![Roblox Studio](https://img.shields.io/badge/ENGINE-Roblox_Studio-0b0f14?style=for-the-badge&logo=roblox&logoColor=00e5ff)
+![Luau](https://img.shields.io/badge/LANG-Luau-0b0f14?style=for-the-badge&logo=lua&logoColor=ff6b2c)
+![Neovim](https://img.shields.io/badge/EDITOR-Neovim-0b0f14?style=for-the-badge&logo=neovim&logoColor=e8c872)
+![GitHub](https://img.shields.io/badge/BASE-GitHub-0b0f14?style=for-the-badge&logo=github&logoColor=e6f7ff)
 
 </div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:12303a,100:ff6b2c&height=3&section=header" width="100%"/>
 
-## ☁️ whats up or down
-
-yo, a student figuring out code and game dev as I go.
-No big plan, just poking at stuff until it works (or breaks, then I fix it). Honestly dm me on my socials if you wanna talk, im active. No promises
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:bdb2ff,50:a0c4ff,100:caffbf&height=3&section=header" width="100%"/>
-
-## 🌈 learning rn
+## ▌COMMANDER PROFILE
 
 ```text
-> roblox studio     ▓▓▓░░░░░░░  vibing
-> luau scripting    ▓▓░░░░░░░░  getting there
-> neovim            ▓▓░░░░░░░░  rice in progress
-> git + github      ▓░░░░░░░░░  hello world
+╔════════════════════════════════════════════╗
+║  CODENAME   : YOUR NAME                    ║
+║  CLASS      : Student // Game Dev Recruit  ║
+║  RANK       : Rookie  ▰▱▱▱▱                ║
+║  FREQUENCY  : Lo-fi / Synthwave            ║
+║  OBJECTIVE  : Ship a game of my own        ║
+╚════════════════════════════════════════════╝
 ```
 
-<!-- 🖼️ SLOT 2: SIDE IMAGE (cute sticker, screenshot, pixel art, etc.) -->
+> *"Every signal starts as noise. Keep tuning."*
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff6b2c,50:12303a,100:00e5ff&height=3&section=header" width="100%"/>
+
+## ▌ACTIVE TRAINING
+
+```text
+[ROBLOX STUDIO ]  ▰▰▰▱▱▱▱▱▱▱  30%  // building worlds
+[LUAU SCRIPTING]  ▰▰▱▱▱▱▱▱▱▱  20%  // spells & systems
+[NEOVIM RICE   ]  ▰▰▱▱▱▱▱▱▱▱  20%  // terminal HUD
+[GIT / GITHUB  ]  ▰▱▱▱▱▱▱▱▱▱  10%  // learning the base
+```
+
+<!-- 🖼️ SLOT 2: SIDE VISUAL (character art, logo, screenshot of your game) -->
 <div align="center">
-  <img src="PASTE_ANOTHER_IMAGE_LINK_HERE" width="260" alt="side vibe"/>
+  <img src="PASTE_ANOTHER_IMAGE_LINK_HERE" width="280" alt="side visual"/>
 </div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:e8c872,50:12303a,100:00e5ff&height=3&section=header" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ffd6a5,50:ffb3c6,100:bdb2ff&height=3&section=header" width="100%"/>
+## ▌MISSION LOG
 
-## 🫧 stuff i'm making
+| ID | OPERATION | DETAILS | STATUS |
+|:-:|---|---|:-:|
+| 01 | ❄️ **MAGIC GAME** | Ice spell, magic orbs, obby basics | 🟢 IN PROGRESS |
+| 02 | ⌨️ **NEOVIM CONFIG** | Tokyo Night / hacker-terminal look | 🟡 TUNING |
+| 03 | 🌐 **THIS PROFILE** | Base of operations | 🟢 ONLINE |
 
-| | project | vibe |
-|:-:|---|:-:|
-| ❄️ | **magic game** (ice spells, orbs, obby stuff) | 🌱 growing |
-| 🌙 | **neovim config** | 🔧 tinkering |
-| 🌸 | **this profile** | ✨ you're looking at it |
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:e8c872,100:ff6b2c&height=3&section=header" width="100%"/>
 
-<br/>
+## ▌FREQUENCY SCAN
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a0c4ff,50:caffbf,100:ffd6a5&height=3&section=header" width="100%"/>
-
-## 🎧 random
-
-- 🎵 lo-fi on, brain on (sometimes)
-- 🐛 more bugs than fixes, still going
-- ☕ snack-powered
-
-<!-- 🖼️ SLOT 3: WIDE BANNER / FAVORITE SCREENSHOT -->
-<div align="center">
-  <img src="PASTE_A_WIDE_IMAGE_LINK_HERE" width="90%" alt="banner"/>
-</div>
-
-<br/>
+```text
+signal  ~~~∿∿∿~~~∿∿∿∿∿~~~∿∿~~~∿∿∿∿~~~∿∿∿~~~
+status
